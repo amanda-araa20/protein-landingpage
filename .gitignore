@@ -1,0 +1,25 @@
+# Sistem file dan cache OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Folder build / temporary (kalau nanti pakai tool front-end)
+dist/
+build/
+.cache/
+.tmp/
+*.log
+
+# Node.js (kalau nanti kamu install npm untuk CSS/JS)
+node_modules/
+
+# Backup atau file editor
+*.bak
+*.swp
+*.swo
+*.orig
+
+# Folder personal/editor config
+.vscode/
+.idea/
